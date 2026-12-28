@@ -63,6 +63,10 @@ dd.big { color: var(--acid); font-size: 26px; }
 .steps li { counter-increment: s; border-top: 1px solid var(--line); padding-top: 10px; }
 .steps li::before { content: counter(s, decimal-leading-zero); display: block; color: var(--acid); font: 700 30px Oswald, sans-serif; }
 .steps b { display: block; }
+.lead { margin-top: 12px; font-size: 14px; }
+details { border-top: 1px solid var(--line); padding: 10px 0; }
+summary { cursor: pointer; font-weight: 700; }
+details p { margin-top: 8px; color: var(--muted); }
 .disclosure { margin-top: 8px; font-weight: 700; }
 .fine a { text-decoration: underline; }
 .perks { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
