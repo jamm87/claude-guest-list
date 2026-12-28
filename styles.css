@@ -63,6 +63,10 @@ dd.big { color: var(--acid); font-size: 26px; }
 .steps li { counter-increment: s; border-top: 1px solid var(--line); padding-top: 10px; }
 .steps li::before { content: counter(s, decimal-leading-zero); display: block; color: var(--acid); font: 700 30px Oswald, sans-serif; }
 .steps b { display: block; }
+.fine a { text-decoration: underline; }
+.perks { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.perks li { border-top: 1px solid var(--line); padding-top: 10px; }
+.perks b { display: block; color: var(--acid); }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .art { aspect-ratio: 3 / 4; display: flex; align-items: flex-end; padding: 10px; margin-bottom: 8px; font: 700 clamp(28px, 7vw, 54px)/1 Oswald, sans-serif; text-transform: uppercase; color: var(--ink);

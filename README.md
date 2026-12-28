@@ -1,8 +1,31 @@
 # claude-guest-list
 
-Página estática para compartir un enlace de invitación a Claude con formato de evento de club.
+A static page for sharing a Claude invite link, styled as a club night.
 
-1. El enlace de invitación está en `REFERRAL_URL`, al principio de `app.js`.
-2. Abre `index.html`, o publica la carpeta en cualquier hosting estático.
+Live: https://jamm87.github.io/claude-guest-list/
 
-Fuentes incluidas en `fonts/` (Oswald y Space Mono, licencia OFL).
+## What guest access includes
+
+A guest pass is a free 7-day trial of Claude Pro, unless the offer behind the link says otherwise.
+
+- More usage than the Free plan (usage limits still apply)
+- Claude Code
+- More models, including Opus
+- Longer, multi-step tasks, plus handing off and scheduling tasks
+- Projects and Research
+- Not included: API usage through the Claude Console
+
+Conditions:
+
+- Only for people who have never had a paid subscription to, or free trial of, any Claude product
+- One per person and per account
+- Renews as a paid subscription at the standard price unless you cancel before the trial ends
+
+Sources (checked December 2026): [Guest Pass Terms](https://www.anthropic.com/legal/guest-pass-terms), [What is the Pro plan?](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan), [Pricing](https://claude.com/pricing).
+
+## Setup
+
+1. The invite link is in `REFERRAL_URL`, at the top of `app.js`.
+2. Open `index.html`, or publish the folder on any static host.
+
+Fonts are bundled in `fonts/` (Oswald and Space Mono, OFL licence).
