@@ -9,7 +9,7 @@ Live: https://jamm87.github.io/claude-guest-list/
 A guest pass is a free 7-day trial of Claude Pro, unless the offer behind the link says otherwise.
 
 - More usage than the Free plan (usage limits still apply)
-- Claude Code
+- Claude Code, Cowork and Claude Design
 - More models, including Opus
 - Longer, multi-step tasks, plus handing off and scheduling tasks
 - Projects and Research
@@ -19,9 +19,11 @@ Conditions:
 
 - Only for people who have never had a paid subscription to, or free trial of, any Claude product
 - One per person and per account
-- Renews as a paid subscription at the standard price unless you cancel before the trial ends
+- Payment details are required at signup; no charge unless you continue after the trial
+- Converts to a paid Pro subscription unless you cancel before the trial ends
+- Passes are limited and may expire: first come, first served
 
-Sources (checked December 2026): [Guest Pass Terms](https://www.anthropic.com/legal/guest-pass-terms), [What is the Pro plan?](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan), [Pricing](https://claude.com/pricing).
+Sources (checked December 2026): the Help Center article "Claude Code, Claude Cowork, and Claude Design guest passes", [Guest Pass Terms](https://www.anthropic.com/legal/guest-pass-terms), [What is the Pro plan?](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan), [Pricing](https://claude.com/pricing).
 
 ## Setup
 
