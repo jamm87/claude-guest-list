@@ -1,7 +1,7 @@
-// Enlace de invitación de Claude.
+// Claude invite link.
 const REFERRAL_URL = "https://claude.ai/referral/tq5fYHm_-w";
 
-// ---------- Degradado con dithering ordenado (matriz de Bayer 8x8) ----------
+// ---------- Ordered-dither gradient (8x8 Bayer matrix) ----------
 const BAYER = (() => {
   let m = [[0]];
   while (m.length < 8) {
@@ -15,7 +15,7 @@ const BAYER = (() => {
 
 const rgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
 
-// shade(x, y) devuelve 0..1; cada píxel elige uno de los dos colores vecinos.
+// shade(x, y) returns 0..1; each pixel picks one of the two neighbouring colours.
 function dither(canvas, colors, shade) {
   const { width: w, height: h } = canvas;
   const ctx = canvas.getContext("2d");
@@ -49,7 +49,7 @@ dither(document.getElementById("flyer"), ["#6d2a7a", "#c94a6a", "#f28c48", "#f8d
     return d < 0.34 ? 0.1 + d : 0.95 - y * 0.45 + 0.12 * Math.sin(d * 38);
   });
 
-// ---------- Enlace ----------
+// ---------- Link ----------
 const status = document.querySelector(".status");
 const say = text => { status.textContent = text; };
 
@@ -62,15 +62,15 @@ for (const a of document.querySelectorAll(".js-ref")) {
     a.setAttribute("aria-disabled", "true");
   }
 }
-if (!REFERRAL_URL) say("Enlace pendiente: falta rellenar REFERRAL_URL en app.js.");
+if (!REFERRAL_URL) say("Link pending: set REFERRAL_URL in app.js.");
 
 async function copy() {
-  if (!REFERRAL_URL) return say("Todavía no hay enlace que copiar.");
+  if (!REFERRAL_URL) return say("No link to copy yet.");
   try {
     await navigator.clipboard.writeText(REFERRAL_URL);
-    say("Enlace copiado.");
+    say("Link copied.");
   } catch {
-    say("No se pudo copiar. Enlace: " + REFERRAL_URL);
+    say("Could not copy. Link: " + REFERRAL_URL);
   }
 }
 document.querySelector(".js-copy").addEventListener("click", copy);
@@ -79,7 +79,7 @@ document.querySelector(".js-share").addEventListener("click", async () => {
   try { await navigator.share({ title: document.title, url: REFERRAL_URL }); } catch {}
 });
 
-// Barra inferior cuando el bloque de entradas queda por encima de la pantalla.
+// Bottom bar once the tickets block has scrolled above the screen.
 const sticky = document.querySelector(".sticky");
 new IntersectionObserver(([e]) => {
   sticky.hidden = e.isIntersecting || e.boundingClientRect.top > 0;
