@@ -1,5 +1,5 @@
-// Pega aquí tu enlace de invitación de Claude.
-const REFERRAL_URL = "";
+// Enlace de invitación de Claude.
+const REFERRAL_URL = "https://claude.ai/referral/tq5fYHm_-w";
 
 // ---------- Degradado con dithering ordenado (matriz de Bayer 8x8) ----------
 const BAYER = (() => {
